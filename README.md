@@ -2,12 +2,7 @@
 
 # SOFTWARE ENGINEER | AI & PYTHON ENTHUSIAST
 
-<p>
-  <a href="https://www.linkedin.com/in/ahmad-khayat-75sy">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
 
-</p>
 
 A Computer Engineering passionate about developing innovative solutions using Artificial Intelligence and Python programming. I aim to leverage my technical skills and data analysis expertise to contribute to advanced projects and create a positive impact in the technology field.
 
@@ -19,5 +14,6 @@ A Computer Engineering passionate about developing innovative solutions using Ar
 Feel free to get in touch! I'm always open to discussing new projects, creative ideas, or opportunities to be part of an amazing team.
 
 - **Email:** `Khayyat2003@gmail.com`
-- **LinkedIn:** [`ahmad-khayat-75sy`](https://www.linkedin.com/in/ahmad-khayat-75sy)
+
+GG :)
 
