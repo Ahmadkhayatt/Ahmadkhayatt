@@ -3,9 +3,7 @@
 # SOFTWARE ENGINEER | AI 
 
 
-
-A Computer Engineering passionate about developing innovative solutions using Artificial Intelligence and Python programming. I aim to leverage my technical skills and data analysis expertise to contribute to advanced projects and create a positive impact in the technology field.
-
+before this text , there was a useless article about me 
 </div>
 
 
