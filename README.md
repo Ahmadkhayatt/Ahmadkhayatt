@@ -1,6 +1,6 @@
 <div align="center">
 
-# SOFTWARE ENGINEER | AI
+# SOFTWARE ENGINEER
 
 ~~A long, useless article about me~~
 
