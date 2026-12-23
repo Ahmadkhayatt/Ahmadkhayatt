@@ -1,17 +1,40 @@
 <div align="center">
 
-# SOFTWARE ENGINEER | AI 
+# SOFTWARE ENGINEER | AI
 
+~~A long, useless article about me~~
 
-before this text , there was a useless article about me 
+*Deleted. You're welcome.*
+
+Refactored into nothing. Works better now.
+
 </div>
 
+---
 
+###  The short version
 
-##  How to Reach Me
-Feel free to get in touch! I'm always open to discussing new projects, creative ideas, or opportunities to be part of an amazing team.
+```python
+me = {
+    "job": "Software Engineer",
+    "obsession": ["AI","backend"]
+    "writes": ["code", "bugs", "fixes for those bugs"],
+    "about_me_article": None,  # it's better this way
+}
+```
 
-- **Email:** `Khayyat2003@gmail.com`
+###  How to Reach Me
 
-GG :)
+Got a project, a weird idea, or a team that needs one more human?
 
+**Email:** [Khayyat2003@gmail.com](mailto:Khayyat2003@gmail.com)
+
+> Response time: faster than my builds.
+
+---
+
+<div align="center">
+
+**GG :)**
+
+</div>
